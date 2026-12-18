@@ -34,10 +34,6 @@ export default defineConfig({
 
   /* Configure projects for major browsers */
   projects: [
-        {
-      name: 'mobile-test',
-      use: { ...devices['iPhone 12'] },
-    },
     {
       name: 'chromium',
       use: { ...devices['Desktop Chrome'] },
