@@ -12,7 +12,7 @@ export class UploadPage {
   }
 
   async goto() {
-    await this.page.goto('https://the-internet.herokuapp.com/upload');
+    await this.page.goto('/upload');
   }
 
   async upload(fileName: string) {

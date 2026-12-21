@@ -1,10 +1,10 @@
 import { test as base, expect } from '@playwright/test';
-import { LoginPage } from './LoginPage';
-import { CheckboxesPage } from './CheckboxesPage';
-import { DropdownPage } from './DropdownPage';
-import { MultiSelectPage } from './MultiSelectPage';
-import { StatusCodesPage } from './StatusCodesPage';
-import { UploadPage } from './UploadPage';
+import { LoginPage } from '../pages/LoginPage';
+import { CheckboxesPage } from '../pages/CheckboxesPage';
+import { DropdownPage } from '../pages/DropdownPage';
+import { MultiSelectPage } from '../pages/MultiSelectPage';
+import { StatusCodesPage } from '../pages/StatusCodesPage';
+import { UploadPage } from '../pages/UploadPage';
  
 type Pages = {
   loginPage: LoginPage;

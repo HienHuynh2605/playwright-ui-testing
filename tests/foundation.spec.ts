@@ -1,4 +1,4 @@
-import { test, expect } from '../pages/Fixtures';
+import { test, expect } from '../fixtures/pageFixtures';
  
 //TC01: Form Authentication - Login successful with valid credentials
 test('login pass', async ({ loginPage }) => {

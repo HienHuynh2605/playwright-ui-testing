@@ -10,7 +10,7 @@ export class StatusCodesPage {
   }
 
   async goto() {
-    await this.page.goto('https://the-internet.herokuapp.com/status_codes');
+    await this.page.goto('/status_codes');
   }
 
   statusCodeLink(code: string): Locator {

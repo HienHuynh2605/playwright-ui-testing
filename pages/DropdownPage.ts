@@ -12,6 +12,6 @@ export class DropdownPage {
   }
 
   async goto() {
-    await this.page.goto('https://the-internet.herokuapp.com/dropdown');
+    await this.page.goto('/dropdown');
   }
 }

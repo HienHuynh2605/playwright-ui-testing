@@ -12,6 +12,6 @@ export class CheckboxesPage {
   }
  
   async goto() {
-    await this.page.goto('https://the-internet.herokuapp.com/checkboxes');
+    await this.page.goto('/checkboxes');
   }
 }
