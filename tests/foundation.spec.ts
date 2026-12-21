@@ -1,3 +1,4 @@
+import path from 'path';
 import { test, expect } from '../fixtures/pageFixtures';
  
 test('TC01:Form Authentication - Login successful with valid credentials', async ({ loginPage }) => {
@@ -81,7 +82,7 @@ test('TC07:File Upload - Upload a file', async ({ uploadPage }) => {
   //step1: Navigate to https://the-internet.herokuapp.com/upload
   await uploadPage.goto();
   //step2: Choose file bb.txt
-  await uploadPage.fileInput.setInputFiles({ name: 'bb.txt', mimeType: 'text/plain', buffer: Buffer.from('hello') });
+  await uploadPage.fileInput.setInputFiles(path.join(__dirname, '../data/bb.txt'));
   //step3: Click on Upload button
   await uploadPage.uploadButton.click();
   //step4: Verify uploaded file name bb.txt is shown
