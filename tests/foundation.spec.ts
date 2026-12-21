@@ -82,9 +82,8 @@ test('TC07:File Upload - Upload a file', async ({ uploadPage }) => {
   //step1: Navigate to https://the-internet.herokuapp.com/upload
   await uploadPage.goto();
   //step2: Choose file bb.txt
-  await uploadPage.fileInput.setInputFiles(path.join(__dirname, '../data/bb.txt'));
   //step3: Click on Upload button
-  await uploadPage.uploadButton.click();
+  await uploadPage.upload(path.join(__dirname, '../data/bb.txt'));
   //step4: Verify uploaded file name bb.txt is shown
   await expect(uploadPage.uploadedFiles).toHaveText('bb.txt');
 });
