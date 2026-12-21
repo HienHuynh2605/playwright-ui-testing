@@ -1,10 +1,13 @@
 import { test, expect } from '../fixtures/pageFixtures';
  
-//TC01: Form Authentication - Login successful with valid credentials
-test('login pass', async ({ loginPage }) => {
-  await loginPage.goto();
-  await loginPage.login('tomsmith', 'SuperSecretPassword!');
-  await expect(loginPage.flashMessage).toContainText('You logged into a secure area!');
+test('Form Authentication - Login successful with valid credentials', async ({ loginPage }) => {
+  //step1: Open browser (Playwright opens it automatically)
+  await loginPage.goto(); //step2: Navigate to https://the-internet.herokuapp.com/login
+  await loginPage.usernameTextbox.fill('tomsmith'); //step3: Fill in username with tomsmith
+  await loginPage.passwordTextbox.fill('SuperSecretPassword!'); //step4: Fill in password with SuperSecretPassword!
+  await loginPage.loginButton.click(); //step5: Click on Login button
+  await expect(loginPage.page).toHaveURL(/\/secure/); //step6: Verify home page appears...
+  await expect(loginPage.flashMessage).toContainText('You logged into a secure area!'); //...with the message
 });
  
 //TC02: Form Authentication - Login fail with invalid credentials
