@@ -15,8 +15,8 @@ export class UploadPage {
     await this.page.goto('/upload');
   }
 
-  async upload(fileName: string) {
-    await this.fileInput.setInputFiles({ name: fileName, mimeType: 'text/plain', buffer: Buffer.from('hello') });
+  async upload(filePath: string) {
+    await this.fileInput.setInputFiles(filePath);
     await this.uploadButton.click();
   }
 }
