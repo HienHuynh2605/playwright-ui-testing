@@ -5,6 +5,11 @@ import { DropdownPage } from '../pages/DropdownPage';
 import { MultiSelectPage } from '../pages/MultiSelectPage';
 import { StatusCodesPage } from '../pages/StatusCodesPage';
 import { UploadPage } from '../pages/UploadPage';
+import { WebTablePage } from '../pages/WebTablePage';
+import { DragDropPage } from '../pages/DragDropPage';
+import { HorizontalSliderPage } from '../pages/HorizontalSliderPage';
+import { ContextMenuPage } from '../pages/ContextMenuPage';
+import { DownloadPage } from '../pages/DownloadPage';
  
 type Pages = {
   loginPage: LoginPage;
@@ -13,6 +18,11 @@ type Pages = {
   multiSelectPage: MultiSelectPage;
   statusCodesPage: StatusCodesPage;
   uploadPage: UploadPage;
+  webTablePage: WebTablePage;
+  dragDropPage: DragDropPage;
+  horizontalSliderPage: HorizontalSliderPage;
+  contextMenuPage: ContextMenuPage;
+  downloadPage: DownloadPage;
 };
  
 // Fixtures only create Page Objects - no locators here
@@ -34,6 +44,21 @@ export const test = base.extend<Pages>({
   },
   uploadPage: async ({ page }, use) => {
   await use(new UploadPage(page));
+  },
+  webTablePage: async ({ page }, use) => {
+  await use(new WebTablePage(page));
+  },
+  dragDropPage: async ({ page }, use) => {
+  await use(new DragDropPage(page));
+  },
+  horizontalSliderPage: async ({ page }, use) => {
+  await use(new HorizontalSliderPage(page));
+  },
+  contextMenuPage: async ({ page }, use) => {
+  await use(new ContextMenuPage(page));
+  },
+  downloadPage: async ({ page }, use) => {
+  await use(new DownloadPage(page));
   },
 });
  
